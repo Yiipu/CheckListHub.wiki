@@ -9,19 +9,19 @@ gitGraph
    branch develop
    checkout develop
    commit
-   branch feature-login
-   checkout feature-login
+   branch fe
+   checkout fe
    commit
    commit
    checkout develop
-   branch feature-search
-   checkout feature-search
+   branch be
+   checkout be
    commit
    commit
    commit
    checkout develop
-   merge feature-login
-   merge feature-search
+   merge fe
+   merge be
    commit
    branch release
    checkout release
@@ -33,5 +33,6 @@ gitGraph
 ```
 
 - `main` 分支被部署到生产环境
-- `develop` 分支用于分离生产与开发，但是不要在 `develop` 上直接进行开发，请参考下一条
-- `feature-[name]` 分支从 `develop` 捡出，开发一个单独的功能
+- `develop` 分支用于分离生产与开发、定义前后端接口。不要在 `develop` 上直接进行开发，请参考下一条
+- `fe` 和 `be` 分支从 `develop` 捡出，分别负责前端/后端开发
+- `release` 分支用于部署前的测试和简单的 debug
