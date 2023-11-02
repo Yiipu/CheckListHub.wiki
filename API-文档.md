@@ -5,9 +5,7 @@
 |errcode|number|错误码|
 |errmsg|string|错误信息|
 
-## 清单
-
-### checklist
+## checklist
 
 获取清单
 
@@ -15,19 +13,19 @@
 |--|--|
 |GET|checklist|
 
-#### 请求参数
+### 请求参数
 
 |键|值类型|说明|
 |--|--|--|
 |id|number|清单的id|
 
-#### 返回参数
+### 返回参数
 
 |键|值类型|说明|
 |--|--|--|
 |data|json|清单，示例见 [CheckList](数据结构#checklist)|
 
-### collection
+## collection
 
 获取一个清单的列表
 
@@ -35,13 +33,13 @@
 |--|--|
 |GET|collection|
 
-#### 请求参数
+### 请求参数
 
 |键|值类型|说明|
 |--|--|--|
 |id|number|列表的id|
 
-#### 返回参数
+### 返回参数
 
 |键|值类型|说明|
 |--|--|--|
