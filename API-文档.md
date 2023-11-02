@@ -27,7 +27,7 @@
 |--|--|--|
 |data|json|清单，示例见 [CheckList](数据结构#checklist)|
 
-## collection
+### collection
 
 获取一个清单的列表
 
